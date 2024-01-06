@@ -19,7 +19,7 @@ A spring-loaded boxing glove has a durability of 465. The apparatus's durability
 
 When the spring-loaded boxing glove is placed in a dispenser, the dispenser can shoot out a boxing glove projectile.
 ### Boxing glove projectile
-When hitting any entity, a boxing glove projectile pierces through them and continues its flight. A living entity hit will be knocked back a distance of ~12 blocks and is forced to dismount whatever it is riding. Hitting a player using a shield will neither damage that player or knock them back. Its flight is stopped only when it strikes a block or reaches its maximum distance. 
+When hitting any entity, a boxing glove projectile pierces through them and continues its flight. A living entity hit will be knocked back a distance of ~12 blocks and is forced to dismount whatever it is riding. Hitting a player using a shield will neither damage that player or knock them back. Its flight is stopped only when it strikes a block or reaches its maximum distance.
 
 By default, the maximum distance of the projectile is 10 blocks.
 
@@ -60,8 +60,9 @@ Notes:
 
 # Configurations
 ## Punchy glove griefing
-Server-side config. If this is set to true, blocks with a hardness of 0.3 or below (excluding leaves) are destroyed and do not obstruct the projectile's flight path. Glass-based builds may be in danger in multiplayer servers.
+Server-side config. If this is set to true, blocks with a hardness of 0.3 or below (excluding leaves) are destroyed and do not obstruct the projectile's flight path. Glass-based builds may be in danger in multiplayer servers. Default value is false.
 
 # Trivia
 * The death message from being killed by a player using a spring-loaded boxing glove is "X was walloped into submission by Y."
 * The "spring" from the spring-loaded boxing glove is actually a modified version of the beam emitted by an end crystal to heal an ender dragon.
+* What inspired the developer to create the spring-loaded boxing glove was this [meme (contains sensitive language)](https://x.com/kickfliptomboys/status/1633290153438347265?s=20) and [gif](https://x.com/VicGalaxyy/status/1633615437454884865?s=20).
