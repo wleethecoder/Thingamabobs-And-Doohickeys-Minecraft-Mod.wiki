@@ -1,0 +1,3 @@
+| Icon | Advancement | In-game description | Parent | Actual requirements (if different) |
+| - | - | - | - | - |
+| <img width="100" alt="Screenshot 2024-01-06 at 1 08 41 AM" src="https://github.com/wleethecoder/Thingamabobs-And-Doohickeys-Minecraft-Mod/assets/22279836/66d59862-1054-45bb-bd23-f6228c098a97"> | A Preposterous Outcome | Hit at least 100 mobs simultaneously with a Comically Large Mallet or Spring-Loaded Boxing Glove | Adventure | Hit at least 100 mobs with either one swing from a Comically Large Mallet or one shot from a Spring-Loaded Boxing Glove. |
