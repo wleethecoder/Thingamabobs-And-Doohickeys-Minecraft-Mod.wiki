@@ -42,8 +42,8 @@ By default, it takes 1.75 seconds to fill a mallet's charge attack meter. The Ha
 | Unbreaking | III | <img width="100" alt="Screenshot 2024-01-06 at 12 33 19 AM copy" src="https://github.com/wleethecoder/Thingamabobs-And-Doohickeys-Minecraft-Mod/assets/22279836/b2b46e16-a737-445e-b57c-8a10249244fa"> |
 | Mending | I | <img width="50" alt="Screenshot 2024-01-06 at 12 33 19 AM" src="https://github.com/wleethecoder/Thingamabobs-And-Doohickeys-Minecraft-Mod/assets/22279836/e19fb37a-0d6e-4f59-9581-a8cc20d4ccf6" align="right"> |
 | Curse of Vanishing | I | <img width="50" alt="Screenshot 2024-01-06 at 12 33 19 AM" src="https://github.com/wleethecoder/Thingamabobs-And-Doohickeys-Minecraft-Mod/assets/22279836/e19fb37a-0d6e-4f59-9581-a8cc20d4ccf6" align="right"> |
-### Configurations
+# Configurations
 ## Mallet friendly fire
 Client-side config. If this is set to true, the player using the mallet does not have to hold down right-click in order to hit villagers, wandering traders, iron golems, tamed animals, and other players.
-### Trivia
+# Trivia
 The death message from being killed by a player using a mallet is "X was squashed into a pancake by Y."
