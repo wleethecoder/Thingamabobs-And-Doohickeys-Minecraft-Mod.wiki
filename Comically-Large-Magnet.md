@@ -10,7 +10,7 @@ As long as it is equipped in the main hand or offhand slot, the comically large 
 ## Breaking blocks
 For every 0.5 seconds, the comically large magnet instantly destroys metallic ores that are in a 8x8x8 cube centered around the user, effectively making its mining range 4 blocks.
 ## Stealing items
-When equipping a comically large magnet, the player automatically picks up dropped metallic items within a 12x12x12 cube centered around the user. Entities within this 6-block range are forced to drop metallic items equipped in the main hand or offhand slot. This gadget can effectively neutralize mobs that use metallic weapons, such as vindicators, vexes, and (zombified) piglins.
+As long as they have room in their inventory, a comically large magnet user automatically picks up dropped metallic items within a 12x12x12 cube centered around the user. Entities within this 6-block range are forced to drop metallic items equipped in the main hand or offhand slot. This gadget can effectively neutralize mobs that use metallic weapons, such as vindicators, vexes, and (zombified) piglins.
 ## Pulling in metallic entities
 Entities wearing metallic armor, iron golems, minecarts, and explosive pastries within a 12x12x12 cube centered around the comically large magnet user are pulled towards that user. Pulled entities are forcibly dismounted from whatever they are riding. In the case of minecarts, they drag their passengers with them. The user can drag those entities with them even when flying with an elytra; however, minecarts will not be able to keep up.
 ## Enchantments
