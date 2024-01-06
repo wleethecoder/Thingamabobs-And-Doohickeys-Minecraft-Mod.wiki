@@ -51,8 +51,9 @@ By default, it takes 1.75 seconds to fill a mallet's charge attack meter. The Ha
 
 # Configurations
 ## Mallet friendly fire
-Client-side config. If this is set to true, the player using the mallet does not have to hold down right-click in order to hit villagers, wandering traders, iron golems, tamed animals, and other players.
+Client-side config. If this is set to true, the player using the mallet does not have to hold down right-click in order to hit villagers, wandering traders, iron golems, tamed animals, and other players. Default value is false.
 
 # Trivia
 * The death message from being killed by a player using a mallet is "X was squashed into a pancake by Y."
 * A player in Creative mode can actually hold an item in the offhand slot while equipping a mallet.
+* According to the developer, implementing the first and third person animations for the comically large mallet was downright arduous.
