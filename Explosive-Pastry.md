@@ -30,3 +30,4 @@ Server-side config. If this is set to true, explosive pastries can destroy block
 * It is intended for explosive pastries to explode when hitting another projectile in midair, but this behavior is inconsistent. For example, an arrow colliding with an explosive pastry may cause the former to lose its momentum and the latter to continue on its flight path unaffected.
 * Explosions from exploding pastries destroy items. However, the developer forgot if he intended this behavior.
 * The developer intended for the explosions to deal less damage to entities that are obstructed by blocks, but he gave up because the vanilla explosion damage mechanics were "too complicated."
+* The inspiration to create the explosive pastry was [this image of the fictional character "The Mask."](https://static.wikia.nocookie.net/ultimatepopculture/images/1/13/Msktpb.jpg/revision/latest?cb=20130823180229)
