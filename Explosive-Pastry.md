@@ -20,6 +20,8 @@ Explosive pastries deal 7 damage upon exploding. The explosion is different from
 Explosions from explosive pastries do not destroy any blocks unless the "Explosive Pastry Griefing" config is set to true.
 
 Other than appearance, there is no difference between explosive pumpkin pies and explosive cakes.
+### Defusing
+When touching a liquid such as water and lava, explosive pastries become defused. An explosive pumpkin pie drops a pumpkin pie, and an explosive cake drops a cake.
 ## Dispenser
 Explosive pastries can be fired from dispensers.
 # Configurations
