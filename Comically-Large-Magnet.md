@@ -6,7 +6,7 @@ A comically large magnet is a tool that pulls in nearby metallic items and entit
 | Block of Iron | <img width="300" alt="magnet_recipe" src="https://github.com/wleethecoder/Thingamabobs-And-Doohickeys-Minecraft-Mod/assets/22279836/6b420d49-b12e-4993-b28f-6f4f8aa5c26d"> |
 
 # Usage
-As long as it is equipped in the main hand or offhand slot, the comically large magnet requires no input from the user. The gadget only works when the user is a player.
+As long as it is equipped in the main hand or offhand slot, the comically large magnet requires no input from the user. The gadget only works when the user is a player. It has a durability of 250.
 ## Breaking blocks
 For every 0.5 seconds, the comically large magnet instantly destroys metallic ores that are in a 8x8x8 cube centered around the user, effectively making its mining range 4 blocks.
 ## Stealing items
