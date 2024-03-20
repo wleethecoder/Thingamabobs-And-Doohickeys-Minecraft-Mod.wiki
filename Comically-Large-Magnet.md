@@ -1,7 +1,7 @@
 A comically large magnet is a tool that pulls in nearby metallic items and entities towards the user.
 
 # Crafting
-| Ingrdients  | Crafting Recipe |
+| Ingredients  | Crafting Recipe |
 | - | - |
 | Block of Iron | <img width="300" alt="magnet_recipe" src="https://github.com/wleethecoder/Thingamabobs-And-Doohickeys-Minecraft-Mod/assets/22279836/6b420d49-b12e-4993-b28f-6f4f8aa5c26d"> |
 
