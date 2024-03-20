@@ -2,7 +2,7 @@ Explosive pastries are throwable combat items that sticks onto its target before
 
 # Crafting
 The following recipes are shapeless, meaning that the ingredients can be placed in any arrangement in the crafting grid.
-| Name | Ingrdients  | Crafting Recipe |
+| Name | Ingredients  | Crafting Recipe |
 | - | - | - |
 | Explosive Pumpkin Pie | Pumpkin Pie + Gunpowder + Iron Ingot | <img width="300" alt="explosive_pumpkin_pie_recipe" src="https://github.com/wleethecoder/Thingamabobs-And-Doohickeys-Minecraft-Mod/assets/22279836/9a84a955-f4d7-4232-ab31-85204b379472"> |
 | Explosive Cake | Cake + Gunpowder + Iron Ingot | <img width="300" alt="explosive_cake_recipe" src="https://github.com/wleethecoder/Thingamabobs-And-Doohickeys-Minecraft-Mod/assets/22279836/13efe317-6a5b-41d2-921b-3f185911b54e"> |
