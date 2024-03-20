@@ -1,7 +1,7 @@
 A spring-loaded boxing glove is a mid-range weapon that loads and fires like a crossbow. Most notably, its projectile sports a high knockback. 
 
 # Crafting
-| Ingrdients  | Crafting Recipe |
+| Ingredients  | Crafting Recipe |
 | - | - |
 | Iron Ingot + Leather + Chain + Crossbow | <img width="300" alt="punchy_glove_recipe" src="https://github.com/wleethecoder/Thingamabobs-And-Doohickeys-Minecraft-Mod/assets/22279836/8b52d459-b158-420f-b161-6b9b8d3ce50c"> |
 
