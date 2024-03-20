@@ -1,7 +1,7 @@
 A comically large mallet is a slow, two-handed weapon that deals massive damage to entities in an area. When equipped, the player is unable to hold an item in the offhand slot.
 
 # Crafting
-| Ingrdients  | Crafting Recipe |
+| Ingredients  | Crafting Recipe |
 | - | - |
 | Block of Iron + Stick | <img width="300" alt="mallet_recipe" src="https://github.com/wleethecoder/Thingamabobs-And-Doohickeys-Minecraft-Mod/assets/22279836/c4a0d64d-5379-4520-ac96-45fde4c209c3"> |
 
